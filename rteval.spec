@@ -23,6 +23,7 @@ Requires:	trace-cmd
 Requires:	sysstat
 Requires:	bzip2
 Requires:       kernel-headers
+Requires:       sos
 BuildArch:	noarch
 Obsoletes:	rteval <= 1.7
 Requires:	numactl
